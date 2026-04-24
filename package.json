@@ -1,0 +1,12 @@
+{
+  "name": "moji-realtimechatapp",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:web": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:mobile": "concurrently \"npm --prefix backend run dev\" \"npm --prefix reactnative run start\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
